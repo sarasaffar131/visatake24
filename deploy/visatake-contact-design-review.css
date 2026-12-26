@@ -1,0 +1,36 @@
+/* Visatake design corrections; review and append after the existing night stylesheet. */
+/* White passenger aircraft, with gray shading and dark cabin windows. */
+.takeoff-plane [fill="#EAF0F6"] { fill: #ffffff; }
+.takeoff-plane [fill="#9db0c8"] { fill: #eef3f8; }
+.takeoff-plane [fill="#a7bbd1"] { fill: #dce6ef; }
+.takeoff-plane [fill="#142B49"] { fill: #172d43; }
+.takeoff-plane [stroke="#142B49"] { stroke: #172d43; }
+.takeoff-plane [stroke="#C6A15B"] { stroke: #a4b7cb; }
+
+/* Keep the contact popover legible on all public routes, including the dark home. */
+body .mobile-contact-panel,
+body:has(.hero-wrap) .mobile-contact-panel {
+  background:#152030; border-color:#3c5775; color:#f1f5f9;
+  width:min(19rem, calc(100vw - 2rem));
+  padding:0.5rem;
+  box-shadow:0 12px 32px #0007;
+}
+body .mobile-contact-panel a,
+body:has(.hero-wrap) .mobile-contact-panel a {
+  color:#f1f5f9; font-size:0.95rem; font-weight:600; min-height:44px;
+  gap:0.75rem; padding:0.65rem 0.85rem; text-decoration:none;
+}
+body .mobile-contact-panel a svg { color:#8bd7ff; flex-shrink:0; }
+body .mobile-contact-panel a img { filter:brightness(0) invert(1); flex-shrink:0; }
+body .mobile-contact-panel a:hover,
+body .mobile-contact-panel a:focus-visible {
+  background:#263b53; color:#ffdc63;
+}
+body .mobile-contact-panel a:focus-visible { outline:2px solid #ffdc63; }
+/* Contact and consultation information panels align with the page container. */
+main .container.page > article.panel.prose:has(> section[aria-label="راه‌های مشاوره رایگان"]) {
+  max-width:none; width:100%; box-sizing:border-box;
+}
+main .container.page > article.panel.prose:has(> section[aria-label="راه‌های مشاوره رایگان"]) .grid {
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));
+}
